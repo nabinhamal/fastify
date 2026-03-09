@@ -1,0 +1,17 @@
+@baseUrl = http://localhost:3000
+
+### Get Home
+GET {{baseUrl}}/
+
+### Create User
+POST {{baseUrl}}/api/users
+Content-Type: application/json
+
+{
+  "name": "Nabin Hamal",
+  "email": "[EMAIL_ADDRESS]",
+  "password": 1111
+}
+
+### Get User by ID
+GET {{baseUrl}}/1
