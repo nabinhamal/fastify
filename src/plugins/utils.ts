@@ -5,6 +5,7 @@ import fastifyUnderPressure from "@fastify/under-pressure";
 import fastifySensible from "@fastify/sensible";
 import { FastifyPluginAsync } from "fastify";
 import fp from "fastify-plugin";
+import { pipeline } from "node:stream/promises";
 
 const utilsPlugin: FastifyPluginAsync = async (fastify, options) => {
   // HTTP Utilities (error handlers, etc.)
